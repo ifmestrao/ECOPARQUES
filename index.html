@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoParques - Reutilización Creativa</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-recycle logo-icon"></i>
+                    <h1>EcoParques</h1>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#educacion">Educación</a></li>
+                        <li><a href="#tutoriales">Tutoriales</a></li>
+                        <li><a href="#comunidad">Comunidad</a></li>
+                        <li><a href="#retos">Retos</a></li>
+                    </ul>
+                </nav>
+                <div class="auth-buttons">
+                    <button class="btn btn-outline" id="loginBtn">Iniciar Sesión</button>
+                    <button class="btn btn-primary" id="registerBtn">Registrarse</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="container">
+            <h2>Transforma Residuos en Oportunidades</h2>
+            <p>Únete a nuestra comunidad para promover la reutilización creativa en parques locales y contribuir a un futuro más sostenible.</p>
+            <button class="btn btn-primary btn-large">Comenzar Ahora</button>
+        </div>
+    </section>
+
+    <!-- Sección Educación -->
+    <section id="educacion" class="education">
+        <div class="container">
+            <div class="section-title">
+                <h2>Educación Ambiental</h2>
+                <p>Aprende sobre la importancia del reciclaje creativo y su impacto en nuestros parques</p>
+            </div>
+            <div class="education-cards" id="educationCards">
+                <!-- Las tarjetas se cargarán dinámicamente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Tutoriales -->
+    <section id="tutoriales" class="tutorials">
+        <div class="container">
+            <div class="section-title">
+                <h2>Tutoriales Creativos</h2>
+                <p>Sigue nuestros pasos para transformar materiales reciclables en objetos útiles</p>
+            </div>
+            <div class="tutorial-filters">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="facil">Fácil</button>
+                <button class="filter-btn" data-filter="medio">Medio</button>
+                <button class="filter-btn" data-filter="dificil">Difícil</button>
+            </div>
+            <div class="tutorials-grid" id="tutorialsGrid">
+                <!-- Los tutoriales se cargarán dinámicamente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Comunidad -->
+    <section id="comunidad" class="community">
+        <div class="container">
+            <div class="section-title">
+                <h2>Espacio Colaborativo</h2>
+                <p>Comparte tus ideas y proyectos con la comunidad</p>
+            </div>
+            <div class="community-actions">
+                <button class="btn btn-primary" id="uploadIdeaBtn">
+                    <i class="fas fa-plus"></i> Subir Idea
+                </button>
+            </div>
+            <div class="community-grid" id="communityGrid">
+                <!-- Las ideas de la comunidad se cargarán dinámicamente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Retos -->
+    <section id="retos" class="challenges">
+        <div class="container">
+            <div class="section-title">
+                <h2>Retos Semanales</h2>
+                <p>Participa en nuestros desafíos y gana reconocimiento</p>
+            </div>
+            <div class="challenges-container" id="challengesContainer">
+                <!-- Los retos se cargarán dinámicamente -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>EcoParques</h3>
+                    <p>Promoviendo la sostenibilidad en parques locales a través del reciclaje creativo.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Enlaces Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#educacion">Educación</a></li>
+                        <li><a href="#tutoriales">Tutoriales</a></li>
+                        <li><a href="#comunidad">Comunidad</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <p>info@ecoparques.org</p>
+                    <p>+1 234 567 890</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 EcoParques. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modales -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Iniciar Sesión</h2>
+            <form id="loginForm">
+                <input type="email" placeholder="Correo electrónico" required>
+                <input type="password" placeholder="Contraseña" required>
+                <button type="submit" class="btn btn-primary">Ingresar</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="registerModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Registrarse</h2>
+            <form id="registerForm">
+                <input type="text" placeholder="Nombre completo" required>
+                <input type="email" placeholder="Correo electrónico" required>
+                <input type="password" placeholder="Contraseña" required>
+                <input type="password" placeholder="Confirmar contraseña" required>
+                <button type="submit" class="btn btn-primary">Registrarse</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="uploadModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Subir Idea Creativa</h2>
+            <form id="uploadForm">
+                <input type="text" placeholder="Título de la idea" required>
+                <textarea placeholder="Descripción" required></textarea>
+                <input type="file" id="ideaImage" accept="image/*">
+                <label for="ideaImage" class="file-label">
+                    <i class="fas fa-upload"></i> Seleccionar imagen
+                </label>
+                <button type="submit" class="btn btn-primary">Publicar Idea</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+    <script src="auth.js"></script>
+    <script src="tutorials.js"></script>
+    <script src="community.js"></script>
+</body>
+</html>
